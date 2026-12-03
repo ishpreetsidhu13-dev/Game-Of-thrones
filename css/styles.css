@@ -31,3 +31,225 @@ h3 {
 a {
     color: #7b1e24;
 }
+/* Header */
+header {
+    background-color: #181818;
+    color: #e8dfcc;
+    border-bottom: 4px double #c5a059;
+}
+
+header h1 {
+    color: #c5a059;
+}
+
+header p {
+    font-style: italic;
+}
+
+/* Nav */
+.navbar {
+    border-bottom: 3px solid #c5a059;
+}
+
+.navbar .nav-link {
+    color: #e8dfcc;
+    padding: 12px 20px;
+}
+
+.navbar .nav-link:hover {
+    background-color: #7b1e24;
+    color: white;
+}
+
+/* Home */
+#home {
+    background-color: #30343b;
+    color: #e8dfcc;
+}
+
+#home h2 {
+    color: #c5a059;
+}
+
+.eyebrow {
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+}
+
+.cover {
+    max-height: 350px;
+    width: auto;
+}
+
+/* Story */
+#story img {
+    max-height: 350px;
+    width: auto;
+    border: 2px solid #c5a059;
+}
+
+/* Houses */
+#houses {
+    background-color: #7b1e24;
+    color: #e8dfcc;
+}
+
+.house-banner {
+    max-height: 180px;
+    width: auto;
+}
+
+figcaption {
+    margin-top: 10px;
+}
+
+/* Accordion */
+.accordion-button {
+    background-color: #e8dfcc;
+    color: #181818;
+}
+
+.accordion-body {
+    background-color: #f5efe3;
+    color: #181818;
+}
+
+/* Collection */
+#books {
+    background-color: #181818;
+    color: #e8dfcc;
+    border-top: 3px double #c5a059;
+    border-bottom: 3px double #c5a059;
+}
+
+#books h2 {
+    color: #c5a059;
+}
+
+.series-cover {
+    max-height: 280px;
+    width: auto;
+}
+
+/* Reviews */
+.review {
+    background-color: #f5efe3;
+    border-left: 3px solid #7b1e24;
+    padding: 20px;
+    height: 100%;
+}
+
+.review p {
+    font-style: italic;
+}
+
+.review cite {
+    color: #7b1e24;
+}
+
+/* Author */
+.author {
+    max-height: 240px;
+    border: 3px solid #c5a059;
+}
+
+/* Buy Now */
+#buy {
+    background-color: #30343b;
+    color: #e8dfcc;
+}
+
+#buy h2 {
+    color: #c5a059;
+}
+
+/* Form */
+form {
+    max-width: 300px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+form button {
+    width: 100%;
+}
+
+form p {
+    text-align: center;
+}
+
+/* Tabs */
+.nav-tabs .nav-link {
+    color: #e8dfcc;
+}
+
+.nav-tabs .nav-link.active {
+    background-color: #7b1e24;
+    color: white;
+    border-color: #7b1e24;
+}
+
+.tab-content {
+    background-color: #f5efe3;
+    color: #181818;
+}
+
+/* Artical Info*/
+.book-details p {
+    padding: 8px;
+    border-bottom: 1px solid #c5a059;
+    margin-bottom: 0;
+}
+
+.book-details strong {
+    color: #7b1e24;
+}
+
+/* Amazon Buttons */
+.amazon-button {
+    background-color: #c5a059;
+    color: #181818;
+    border: 1px solid #c5a059;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+.amazon-button:hover {
+    background-color: #7b1e24;
+    color: white;
+    border-color: #7b1e24;
+}
+
+/* Footer */
+footer {
+    background-color: #181818;
+    color: #e8dfcc;
+    border-top: 4px double #c5a059;
+}
+
+/* Mobile*/
+@media (max-width: 767px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    .cover {
+        max-height: 280px;
+    }
+
+    #story img {
+        max-height: 250px;
+    }
+
+    .house-banner {
+        max-height: 130px;
+    }
+
+    .series-cover {
+        max-height: 220px;
+    }
+}
