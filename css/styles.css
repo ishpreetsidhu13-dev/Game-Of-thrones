@@ -1,0 +1,33 @@
+/* Custom Font */
+@font-face {
+    font-family: Cinzel;
+    src: url("fonts/Cinzel-VariableFont_wght.ttf") format("truetype");
+}
+
+body {
+    background-color: #e8dfcc;
+    color: #181818;
+    font-family: Georgia, serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Cinzel, Georgia, serif;
+}
+
+h1 {
+    font-size: 3rem;
+}
+
+h2 {
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 1.2rem;
+}
+
+a {
+    color: #7b1e24;
+}
